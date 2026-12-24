@@ -16,3 +16,10 @@ Track student performance by class, gender, subject and teacher.
 Power BI, DAX, PowerPoint
 
 Note: All data is fictional.
+## Dashboard Preview
+
+### Page 1: Overview
+![Overview Page](images/page1.png)
+
+### Page 2: Student Analysis
+![Student Analysis Page](images/page2.png)
